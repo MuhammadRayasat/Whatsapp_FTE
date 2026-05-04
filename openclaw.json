@@ -1,0 +1,40 @@
+{
+  "gateway": {
+    "port": 18789,
+    "host": "0.0.0.0"
+  },
+  "channels": {
+    "whatsapp": {
+      "dmPolicy": "allowlist",
+      "allowFrom": [],
+      "groupPolicy": "deny",
+      "ackReaction": {
+        "emoji": "👀",
+        "direct": true
+      },
+      "textChunkLimit": 4000,
+      "pluginHooks": {
+        "messageReceived": true
+      }
+    }
+  },
+  "agents": {
+    "defaults": {
+      "heartbeat": {
+        "enabled": true,
+        "intervalSeconds": 300
+      }
+    },
+    "list": [
+      {
+        "id": "unity-bot",
+        "name": "Unity Systems Assistant",
+        "workspace": "./workspace",
+        "skills": ["./skills"]
+      }
+    ]
+  },
+  "session": {
+    "dmScope": "agent"
+  }
+}

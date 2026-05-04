@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env
+google-credentials.json
+data/*.db
+*.log
+.openclaw/
+.DS_Store
+*.swp
+*.swo
+*~
+.vscode/
+.idea/

@@ -1,0 +1,39 @@
+{
+  "name": "unity-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "Unity Systems WhatsApp AI Chatbot with Google Sheets integration",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc && node dist/index.js",
+    "sync": "node dist/scripts/sync-sheets.js",
+    "health": "node dist/scripts/health-check.js",
+    "seed": "node dist/scripts/seed-employees.js"
+  },
+  "keywords": [
+    "whatsapp",
+    "openclaw",
+    "ai",
+    "chatbot",
+    "google-sheets"
+  ],
+  "author": "Unity Systems",
+  "license": "MIT",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "googleapis": "^140.0.0",
+    "node-cache": "^5.1.2"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.11",
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.5.4"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "phone": "+923297742837",
+    "name": "Admin User",
+    "department": "IT"
+  },
+  {
+    "phone": "+923009999999",
+    "name": "Test Employee",
+    "department": "HR"
+  }
+]

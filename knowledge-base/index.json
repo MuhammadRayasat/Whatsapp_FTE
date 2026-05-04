@@ -1,0 +1,16 @@
+{
+  "documents": [
+    { "id": "hr-leave", "path": "hr/leave-policy.md", "tags": ["leave", "annual", "eid", "sick"], "source": "local" },
+    { "id": "hr-attendance", "path": "hr/attendance.md", "tags": ["attendance", "timing", "punctuality"], "source": "local" },
+    { "id": "hr-benefits", "path": "hr/benefits.md", "tags": ["benefits", "health", "insurance"], "source": "local" },
+    { "id": "hr-onboarding", "path": "hr/onboarding.md", "tags": ["onboarding", "new", "employee"], "source": "local" },
+    { "id": "it-vpn", "path": "it/vpn-setup.md", "tags": ["vpn", "remote", "network"], "source": "local" },
+    { "id": "it-software", "path": "it/software-access.md", "tags": ["software", "tools", "access"], "source": "local" },
+    { "id": "it-hardware", "path": "it/hardware-requests.md", "tags": ["hardware", "laptop", "equipment"], "source": "local" },
+    { "id": "finance-expense", "path": "finance/expense-policy.md", "tags": ["expense", "reimbursement", "claims"], "source": "local" },
+    { "id": "finance-reimbursement", "path": "finance/reimbursement.md", "tags": ["reimbursement", "payment", "refund"], "source": "local" },
+    { "id": "general-company", "path": "general/company-overview.md", "tags": ["company", "overview", "about"], "source": "local" },
+    { "id": "general-org", "path": "general/org-chart.md", "tags": ["organization", "structure", "departments"], "source": "local" },
+    { "id": "general-office", "path": "general/office-info.md", "tags": ["office", "location", "contact"], "source": "local" }
+  ]
+}

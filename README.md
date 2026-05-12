@@ -1,3 +1,5 @@
+![Unity Systems WhatsApp Bot](./Banner.jpeg)
+
 # Unity Systems WhatsApp AI Chatbot
 
 A WhatsApp-based AI assistant for Unity Systems company employees, powered by OpenClaw and Google Gemini.

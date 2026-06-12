@@ -248,5 +248,3 @@ MIT
 For issues, contact Unity Systems IT Department.
 
 ---
-
-Built By Muhammad Rayasat with colaboration of Claude AI for Full Autonomous
